@@ -6,28 +6,40 @@ Rebuild the lecture 6 transition "movie list → details → Back" with Navigati
 One navigation task per example. The instructor switches examples from the run
 configuration list without editing source files.
 
-## Environment (classroom targets from `lecture7/code-brief.md`)
+## Branches
+
+| Branch | AGP | Gradle wrapper | SDK | Navigation | Notes |
+|---|---|---|---|---|---|
+| `master` | 8.3.1 | 8.4 | 34 | 2.8.9 | the modern line, described by this document |
+| `compat/agp-8.1.1` | 8.1.1 | 8.0 | 34 | 2.8.9 | the classroom config of the lecture; snapshot of the build-verified state |
+| `compat/agp-7.4` | 7.4.2 | 7.5 | 33 | 2.5.3 | old room; fragment 1.6.2, material 1.9.0, viewpager2 1.0.0, kotlin-stdlib pin; `nav-stack` excluded (needs the Navigation 2.8 API) |
+
+The classroom runs `compat/agp-8.1.1`. Each compat branch carries its own note in
+the first lines of this file.
+
+## Environment
 
 - Java source level **8** for all demo code; **JDK 17** runs Gradle (author machine: OpenJDK 17.0.17).
 - `minSdk 26`, `compileSdk 34`, `targetSdk 34`. Kotlin DSL, version catalog.
-- Versions copied from the `compat/agp-8.1.1` branch of `android-fragments`.
 
 | Setting | Wizard created | Decision |
 |---|---|---|
-| AGP | 9.4.1 | **8.1.1** |
-| Gradle wrapper | 9.6.0 | **8.0** (same as the lecture 6 compat branch; the room has installed Gradle 8.1 — check which one runs) |
+| AGP | 9.4.1 | **8.3.1** on master (8.1.1 on the classroom branch) |
+| Gradle wrapper | 9.6.0 | **8.4** on master (8.0 on the classroom branch) |
 | compileSdk / targetSdk | 37 | **34** |
 | Java source | 11 | **8** |
-| appcompat / material / fragment | 1.8.0 / 1.14.0 / (activity-ktx 1.13.0) | compat branch: 1.6.1 / 1.10.0 / 1.8.5 (also recyclerview 1.3.1, constraintlayout 2.1.4) |
+| appcompat / material / fragment | 1.8.0 / 1.14.0 / (activity-ktx 1.13.0) | 1.6.1 / 1.10.0 / 1.8.5 (also recyclerview 1.3.1, constraintlayout 2.1.4) |
 | gradle.properties | configuration-cache on | removed, parity with lecture 6 |
 | settings.gradle.kts | foojay resolver | removed |
 
-Build check (author): sync passed on JDK 17 with wrapper Gradle 8.0 + AGP 8.1.1;
-Navigation 2.8.9 resolved; `:core:test` passed. `assembleDebug` of `nav-basic` and
-`nav-basic-first` passed: Navigation 2.8.9 and fragment 1.8.5 compile on compileSdk 34.
-Verified in the APKs: package names differ (`org.demo.fragments.navbasic`,
-`org.demo.fragments.navbasic.first`); only `nav-basic` carries the VIEW filter with
-scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.md`).
+Build check (author, `compat/agp-8.1.1` state): sync passed on JDK 17 with wrapper
+Gradle 8.0 + AGP 8.1.1; Navigation 2.8.9 resolved; `:core:test` passed. `assembleDebug`
+of `nav-basic` and `nav-basic-first` passed: Navigation 2.8.9 and fragment 1.8.5
+compile on compileSdk 34. Verified in the APKs: package names differ
+(`org.demo.fragments.navbasic`, `org.demo.fragments.navbasic.first`); only `nav-basic`
+carries the VIEW filter with scheme `movies-demo`, host `movie`. Branch build checks:
+`compat/agp-7.4` assembled after the viewpager2 downgrade (reported); `master` on
+8.3.1/8.4 assembled (author run). Device checks: `docs/checks.md`.
 
 ## Modules
 

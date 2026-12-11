@@ -1,7 +1,8 @@
 [versions]
-# Classroom environment of the lecture: AGP 8.1.1, JDK 17 runs Gradle, installed Gradle 8.1 if available.
-# The compat/agp-8.1.1 branch of the lecture 6 project uses the wrapper 8.0; this project repeats it.
-agp = "8.1.1"
+# Master: the modern line (AGP 8.3.1, Gradle 8.4). The branches compat/agp-8.1.1
+# (classroom config, AGP 8.1.1 / Gradle 8.0) and compat/agp-7.4 (old room, AGP
+# 7.4.2 / Gradle 7.5 / SDK 33) carry their own versions of these lines.
+agp = "8.3.1"
 junit = "4.13.2"
 junitVersion = "1.1.5"
 espressoCore = "3.5.1"
