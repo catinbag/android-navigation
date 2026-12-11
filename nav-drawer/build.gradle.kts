@@ -6,12 +6,12 @@ plugins {
 // Top-level screens get the menu button, the details screen gets "Up" (frame 7.R3.1).
 android {
     namespace = "org.demo.fragments.navdrawer"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navdrawer"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

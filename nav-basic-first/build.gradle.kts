@@ -7,12 +7,12 @@ plugins {
 // only the applicationId differs so both apps install side by side.
 android {
     namespace = "org.demo.fragments.navbasic"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navbasic.first"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

@@ -7,12 +7,12 @@ plugins {
 // In class the instructor adds app:popUpTo and popUpToInclusive (frame 5.R1.2).
 android {
     namespace = "org.demo.fragments.navbasic"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navbasic.cycle"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

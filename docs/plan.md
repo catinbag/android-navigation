@@ -1,5 +1,11 @@
 # Plan: lecture 7 demos (Navigation between fragments)
 
+> This is the branch `compat/agp-7.4`: AGP 7.4.2, Gradle 7.5, `compileSdk` and
+> `targetSdk` 33, `fragment` 1.6.2, `material` 1.9.0, `navigation` 2.5.3, the
+> kotlin-stdlib pin in the root build file. The `nav-stack` module is not built
+> here (it needs the Navigation 2.8 API). The tables below describe `master`
+> (AGP 8.3.1, Gradle 8.4, SDK 34). Everything else is the same.
+
 ## Goal
 
 Rebuild the lecture 6 transition "movie list → details → Back" with Navigation Component.
@@ -79,7 +85,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | 7R1 | `nav-bottom`: bottom bar sections | yes | `assembleDebug` OK; device checks pending |
 | 7R2 | `nav-drawer`: drawer, Up vs Back | yes | `assembleDebug` OK; device checks pending |
 | 7R4 | `nav-tabs`: tabs in details | yes | `assembleDebug` OK; device checks pending |
-| extra | `nav-stack`: visible stack | yes | `assembleDebug` OK; device checks pending |
+| extra | `nav-stack`: visible stack | yes | OK on device (reported) |
 
 ## Docs
 

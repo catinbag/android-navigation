@@ -6,12 +6,12 @@ plugins {
 // throws IllegalArgumentException; the demo catches it and logs to Logcat.
 android {
     namespace = "org.demo.fragments.navbasic"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navbasic.crash"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

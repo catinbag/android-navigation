@@ -6,12 +6,12 @@ plugins {
 // Menu item ids equal the nested graph ids; NavigationUI keeps a stack per section.
 android {
     namespace = "org.demo.fragments.navbottom"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navbottom"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

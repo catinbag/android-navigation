@@ -9,12 +9,12 @@ plugins {
 // package stays as in the slides; only the applicationId differs.
 android {
     namespace = "org.demo.fragments.navbasic"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navbasic.safeargs"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

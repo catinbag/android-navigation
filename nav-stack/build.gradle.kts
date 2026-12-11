@@ -6,12 +6,12 @@ plugins {
 // host, top first; popBackStack() in the details pops the stack from code.
 android {
     namespace = "org.demo.fragments.navstack"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navstack"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

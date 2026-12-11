@@ -6,12 +6,12 @@ plugins {
 // ViewPager2 + FragmentStateAdapter, TabLayoutMediator binds the tabs. One destination in the stack.
 android {
     namespace = "org.demo.fragments.navtabs"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.navtabs"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }

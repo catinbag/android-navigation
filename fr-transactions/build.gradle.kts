@@ -6,12 +6,12 @@ plugins {
 // No Navigation dependency here: the comparison with nav-basic is the point of the demo.
 android {
     namespace = "org.demo.fragments.frtransactions"
-    compileSdk = 34
+    compileSdk = 33
 
     defaultConfig {
         applicationId = "org.demo.fragments.frtransactions"
         minSdk = 26
-        targetSdk = 34
+        targetSdk = 33
         versionCode = 1
         versionName = "1.0"
     }
