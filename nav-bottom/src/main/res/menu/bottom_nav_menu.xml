@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The item ids match the nested graph ids in bottom_nav.xml. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/movies"
+        android:icon="@drawable/ic_movies"
+        android:title="@string/movies" />
+    <item
+        android:id="@+id/favorites"
+        android:icon="@drawable/ic_favorites"
+        android:title="@string/favorites" />
+    <item
+        android:id="@+id/genres"
+        android:icon="@drawable/ic_genres"
+        android:title="@string/genres" />
+</menu>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Root graph: three sections. Item ids of the bottom bar equal the nested graph ids.
+     Navigation 2.4+ saves and restores a stack per section. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/bottom_nav_root"
+    app:startDestination="@id/movies">
+
+    <navigation
+        android:id="@+id/movies"
+        app:startDestination="@id/movie_list">
+        <fragment
+            android:id="@+id/movie_list"
+            android:name="org.demo.fragments.navbottom.MovieListFragment">
+            <action
+                android:id="@+id/action_list_to_details"
+                app:destination="@id/movie_details" />
+        </fragment>
+        <fragment
+            android:id="@+id/movie_details"
+            android:name="org.demo.fragments.navbottom.MovieDetailsFragment">
+            <argument
+                android:name="movieId"
+                app:argType="long" />
+        </fragment>
+    </navigation>
+
+    <navigation
+        android:id="@+id/favorites"
+        app:startDestination="@id/favorites_list">
+        <fragment
+            android:id="@+id/favorites_list"
+            android:name="org.demo.fragments.navbottom.FavoritesFragment" />
+    </navigation>
+
+    <navigation
+        android:id="@+id/genres"
+        app:startDestination="@id/genres_list">
+        <fragment
+            android:id="@+id/genres_list"
+            android:name="org.demo.fragments.navbottom.GenresFragment" />
+    </navigation>
+
+</navigation>
