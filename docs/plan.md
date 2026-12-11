@@ -92,3 +92,4 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 `docs/lecture7/` — source materials copied from `../lectures/lec7/`:
 `level1-plan.md` (order, frames), `level2-slides.md` (XML and Java shown in class),
 `code-brief.md` (requirements, checks). Device checks: `docs/checks.md`.
+`README.md` — the project overview for the instructor and the students.
