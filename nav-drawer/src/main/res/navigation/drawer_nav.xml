@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Flat top-level screens: their ids match the drawer menu items.
+     The details screen is not top-level: NavigationUI shows "Up" for it. -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/drawer_nav"
+    app:startDestination="@id/movie_list">
+    <fragment
+        android:id="@+id/movie_list"
+        android:name="org.demo.fragments.navdrawer.MovieListFragment">
+        <action
+            android:id="@+id/action_list_to_details"
+            app:destination="@id/movie_details" />
+    </fragment>
+    <fragment
+        android:id="@+id/movie_details"
+        android:name="org.demo.fragments.navdrawer.MovieDetailsFragment">
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+    </fragment>
+    <fragment
+        android:id="@+id/favorites"
+        android:name="org.demo.fragments.navdrawer.FavoritesFragment" />
+    <fragment
+        android:id="@+id/settings"
+        android:name="org.demo.fragments.navdrawer.SettingsFragment" />
+</navigation>

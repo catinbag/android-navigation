@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- No action bar: the Toolbar in the layout is wired to the NavController by NavigationUI. -->
+<resources>
+    <style name="Theme.NavDrawer" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>

@@ -42,7 +42,8 @@ scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.m
 | `nav-basic-cycle` | application, reserve | reviews loop; ships with the plain `action_reviews_to_list`, the `popUpTo` fix is typed live in class (frames 5.R1.1–5.R1.3) |
 | `nav-basic-crash` | application, reserve | wrong action id: the list action called from details, `IllegalArgumentException` caught and logged (frame 8.2) |
 | `nav-bottom` | application, reserve | bottom bar, sections «Фильмы», «Избранное», «Жанры»; nested graphs, one stack per section (frames 7.R1.1–7.R1.2) |
-| `nav-drawer`, `nav-tabs` | applications | reserve modules 7.R2–7.R4 |
+| `nav-drawer` | application, reserve | drawer «Фильмы», «Избранное», «Настройки»; `AppBarConfiguration`, menu button vs «Up» (frames 7.R2.1–7.R3.1) |
+| `nav-tabs` | application, reserve | tabs in the details screen (frame 7.R4.1) |
 
 Switching method: one application module per variant → one run configuration each,
 own `applicationId` (`org.demo.fragments.navbasic.*`). Only the main `nav-basic`
@@ -60,7 +61,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | Reviews loop | 5.R1.1–5.R1.3 | `nav-basic-cycle` | `nav-basic-cycle` | graph (action from reviews), `ReviewsFragment.java` |
 | Wrong action id | 8.2 | `nav-basic-crash` | `nav-basic-crash` | `MovieDetailsFragment.java`, graph, Logcat |
 | Bottom bar | 7.R1 | `nav-bottom` | `nav-bottom` | `MainActivity.java` `setupWithNavController()`, `bottom_nav.xml`, `bottom_nav_menu.xml` |
-| Drawer, Up vs Back | 7.R2–7.R3 | `nav-drawer` | `nav-drawer` | `MainActivity.java`, `activity_main.xml` |
+| Drawer, Up vs Back | 7.R2–7.R3 | `nav-drawer` | `nav-drawer` | `MainActivity.java`, `activity_main.xml`, `drawer_nav.xml` |
 | Tabs in details | 7.R4 | `nav-tabs` | `nav-tabs` | details fragment, `TabLayoutMediator` |
 
 ## Status
@@ -74,6 +75,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | 2C | `nav-basic-cycle`: reviews loop | yes | `assembleDebug` OK; device checks pending |
 | 8 | `nav-basic-crash`: wrong action id | yes | `assembleDebug` OK; device checks pending |
 | 7R1 | `nav-bottom`: bottom bar sections | yes | `assembleDebug` OK; device checks pending |
+| 7R2 | `nav-drawer`: drawer, Up vs Back | yes | `assembleDebug` OK; device checks pending |
 
 ## Docs
 
