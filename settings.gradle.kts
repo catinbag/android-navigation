@@ -22,5 +22,6 @@ dependencyResolutionManagement {
 rootProject.name = "AndroidNavigation"
 include(":app")
 include(":core")
+include(":fr-transactions")
 include(":nav-basic")
 include(":nav-basic-first")

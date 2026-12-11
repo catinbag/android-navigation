@@ -35,6 +35,7 @@ scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.m
 |---|---|---|
 | `app` | starter stub from the wizard | environment check only, no demo |
 | `core` | Java library, copied from `android-fragments` | `Movies.sample()` (20 movies, ids 1..20), `Movies.find(long)`; works offline |
+| `fr-transactions` | application | module 0: the old navigation from lecture 6 — manual transactions, no Navigation dependency; viewed first |
 | `nav-basic` | application | main example: `movieId` argument, deep link (frames 0.4, 4.1–6.4) |
 | `nav-basic-first` | application, reserve | copy of the first transition with the fixed heading (frames 2.2–3.3), created in stage 2 |
 | `nav-basic-safeargs` | application, reserve | Safe Args variant |
@@ -51,7 +52,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 
 | Example | Frames | Module | Run configuration | Files to open |
 |---|---|---|---|---|
-| Manual transition (lecture 6) | 0.2 | `fr-transactions` (other project) | `fr-transactions` | `MainActivity.java`, `showDetails()` |
+| Manual transition (module 0) | 0.1–0.3 | `fr-transactions` | `fr-transactions` | `MainActivity.java` `showDetails()`, `MovieDetailsFragment.newInstance()` |
 | First transition | 2.2–3.3 | `nav-basic-first` | `nav-basic-first` | `res/navigation/movies_nav.xml`, `res/layout/activity_main.xml`, `MovieListFragment.java`, `MovieDetailsFragment.java` |
 | Main demo (args + deep link) | 0.4, 4.1–6.4 | `nav-basic` | `nav-basic` | graph, manifest, both fragments |
 | Safe Args | 4.R1.1–4.R1.2 | `nav-basic-safeargs` | `nav-basic-safeargs` | both fragments, generated `Directions`/`Args` |
@@ -65,6 +66,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 
 | Stage | Example | Written | Built and run |
 |---|---|---|---|
+| 0 | `fr-transactions`: manual transition | yes | pending |
 | 1 | `nav-basic-first`: first transition (fixed heading) | yes | sync and `:core:test` OK (author); device checks pending |
 | 2 | `nav-basic`: main demo (args + deep link) | yes | `assembleDebug` OK; device checks pending |
 

@@ -18,3 +18,4 @@ each reported result.
 | 9 | 2 | Deep link, id 999 (frame 6.4) | The same command with `999` — details show «Фильм не найден» | pending |
 | 10 | 2 | Deep link, abc (frame 6.4) | Return to the list first, then the command with `abc` — the details do not open | pending |
 | 11 | 2 | Merged manifest | In Android Studio open `nav-basic/AndroidManifest.xml` → "Merged Manifest" tab: the activity filter has VIEW + DEFAULT + BROWSABLE, scheme `movies-demo`, host `movie` | pending |
+| 12 | 0 | Manual transition, module 0 | Run configuration `fr-transactions`: a tap opens the details of the same movie as in `nav-basic`; "Back" returns to the list; rotate in details — the same movie, no duplicate list | pending |
