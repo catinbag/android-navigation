@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Navigation stack</string>
+    <string name="pop_action">popBackStack()</string>
+    <string name="stack_panel_default">Stack:</string>
+</resources>
