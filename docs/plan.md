@@ -38,7 +38,7 @@ scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.m
 | `fr-transactions` | application | module 0: the old navigation from lecture 6 — manual transactions, no Navigation dependency; viewed first |
 | `nav-basic` | application | main example: `movieId` argument, deep link (frames 0.4, 4.1–6.4) |
 | `nav-basic-first` | application, reserve | copy of the first transition with the fixed heading (frames 2.2–3.3), created in stage 2 |
-| `nav-basic-safeargs` | application, reserve | Safe Args variant |
+| `nav-basic-safeargs` | application, reserve | Safe Args variant: plugin, generated `Directions`/`Args`, no deep link (frames 4.R1.1–4.R1.2) |
 | `nav-basic-cycle` | application, reserve | reviews loop with `popUpTo` (two shows: plain and fixed) |
 | `nav-basic-crash` | application, reserve | wrong action id from details |
 | `nav-bottom`, `nav-drawer`, `nav-tabs` | applications | reserve modules 7.R1–7.R4 |
@@ -66,9 +66,10 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 
 | Stage | Example | Written | Built and run |
 |---|---|---|---|
-| 0 | `fr-transactions`: manual transition | yes | pending |
+| 0 | `fr-transactions`: manual transition | yes | `assembleDebug` OK; device checks pending |
 | 1 | `nav-basic-first`: first transition (fixed heading) | yes | sync and `:core:test` OK (author); device checks pending |
 | 2 | `nav-basic`: main demo (args + deep link) | yes | `assembleDebug` OK; device checks pending |
+| 2R | `nav-basic-safeargs`: Safe Args | yes | `assembleDebug` OK, Java classes generated; device checks pending |
 
 ## Docs
 

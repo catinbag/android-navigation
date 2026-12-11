@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/movies_nav"
+    app:startDestination="@id/movie_list">
+    <fragment
+        android:id="@+id/movie_list"
+        android:name="org.demo.fragments.navbasic.MovieListFragment">
+        <action
+            android:id="@+id/action_list_to_details"
+            app:destination="@id/movie_details" />
+    </fragment>
+    <fragment
+        android:id="@+id/movie_details"
+        android:name="org.demo.fragments.navbasic.MovieDetailsFragment">
+        <!-- Required argument: the source of the generated Args class. -->
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+    </fragment>
+</navigation>
