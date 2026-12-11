@@ -39,7 +39,7 @@ scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.m
 | `nav-basic` | application | main example: `movieId` argument, deep link (frames 0.4, 4.1–6.4) |
 | `nav-basic-first` | application, reserve | copy of the first transition with the fixed heading (frames 2.2–3.3), created in stage 2 |
 | `nav-basic-safeargs` | application, reserve | Safe Args variant: plugin, generated `Directions`/`Args`, no deep link (frames 4.R1.1–4.R1.2) |
-| `nav-basic-cycle` | application, reserve | reviews loop with `popUpTo` (two shows: plain and fixed) |
+| `nav-basic-cycle` | application, reserve | reviews loop; ships with the plain `action_reviews_to_list`, the `popUpTo` fix is typed live in class (frames 5.R1.1–5.R1.3) |
 | `nav-basic-crash` | application, reserve | wrong action id from details |
 | `nav-bottom`, `nav-drawer`, `nav-tabs` | applications | reserve modules 7.R1–7.R4 |
 
@@ -56,7 +56,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | First transition | 2.2–3.3 | `nav-basic-first` | `nav-basic-first` | `res/navigation/movies_nav.xml`, `res/layout/activity_main.xml`, `MovieListFragment.java`, `MovieDetailsFragment.java` |
 | Main demo (args + deep link) | 0.4, 4.1–6.4 | `nav-basic` | `nav-basic` | graph, manifest, both fragments |
 | Safe Args | 4.R1.1–4.R1.2 | `nav-basic-safeargs` | `nav-basic-safeargs` | both fragments, generated `Directions`/`Args` |
-| Reviews loop | 5.R1.1–5.R1.3 | `nav-basic-cycle` | `nav-basic-cycle` | graph (action from reviews) |
+| Reviews loop | 5.R1.1–5.R1.3 | `nav-basic-cycle` | `nav-basic-cycle` | graph (action from reviews), `ReviewsFragment.java` |
 | Wrong action id | 8.2 | `nav-basic-crash` | `nav-basic-crash` | `MovieDetailsFragment.java`, Logcat |
 | Bottom bar | 7.R1 | `nav-bottom` | `nav-bottom` | `MainActivity.java`, graphs |
 | Drawer, Up vs Back | 7.R2–7.R3 | `nav-drawer` | `nav-drawer` | `MainActivity.java`, `activity_main.xml` |
@@ -70,6 +70,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | 1 | `nav-basic-first`: first transition (fixed heading) | yes | sync and `:core:test` OK (author); device checks pending |
 | 2 | `nav-basic`: main demo (args + deep link) | yes | `assembleDebug` OK; device checks pending |
 | 2R | `nav-basic-safeargs`: Safe Args | yes | `assembleDebug` OK, Java classes generated; device checks pending |
+| 2C | `nav-basic-cycle`: reviews loop | yes | `assembleDebug` OK; device checks pending |
 
 ## Docs
 

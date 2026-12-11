@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/movies_nav"
+    app:startDestination="@id/movie_list">
+    <fragment
+        android:id="@+id/movie_list"
+        android:name="org.demo.fragments.navbasic.MovieListFragment">
+        <action
+            android:id="@+id/action_list_to_details"
+            app:destination="@id/movie_details" />
+    </fragment>
+    <fragment
+        android:id="@+id/movie_details"
+        android:name="org.demo.fragments.navbasic.MovieDetailsFragment">
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+        <action
+            android:id="@+id/action_details_to_reviews"
+            app:destination="@id/reviews" />
+    </fragment>
+    <fragment
+        android:id="@+id/reviews"
+        android:name="org.demo.fragments.navbasic.ReviewsFragment">
+        <!-- Frame 5.R1.1: the plain action adds a second list to the stack.
+             In class (frame 5.R1.2) add here:
+             app:popUpTo="@id/movie_list" and app:popUpToInclusive="true". -->
+        <action
+            android:id="@+id/action_reviews_to_list"
+            app:destination="@id/movie_list" />
+    </fragment>
+</navigation>

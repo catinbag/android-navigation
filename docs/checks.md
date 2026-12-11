@@ -20,3 +20,5 @@ each reported result.
 | 11 | 2 | Merged manifest | In Android Studio open `nav-basic/AndroidManifest.xml` → "Merged Manifest" tab: the activity filter has VIEW + DEFAULT + BROWSABLE, scheme `movies-demo`, host `movie` | pending |
 | 12 | 0 | Manual transition, module 0 | Run configuration `fr-transactions`: a tap opens the details of the same movie as in `nav-basic`; "Back" returns to the list; rotate in details — the same movie, no duplicate list | pending |
 | 13 | 2R | Safe Args | Run configuration `nav-basic-safeargs`: a tap opens the movie with the correct title; the same films 1 and 2 as in `nav-basic`; "Back" returns to the list | pending |
+| 14 | 2C | Loop, plain action (frame 5.R1.1) | Run configuration `nav-basic-cycle`: list → details → "Reviews" → "To the list"; "Back" from the new list returns to reviews (the stack holds a second list) | pending |
+| 15 | 2C | Loop, popUpTo fix (frame 5.R1.2) | Add `app:popUpTo="@id/movie_list"` and `app:popUpToInclusive="true"` to `action_reviews_to_list` in `nav-basic-cycle/src/main/res/navigation/movies_nav.xml`, run again: pass the circle, "Back" from the new list no longer returns to reviews | pending |

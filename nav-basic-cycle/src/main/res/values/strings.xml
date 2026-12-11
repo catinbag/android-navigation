@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Navigation basic (cycle)</string>
+    <string name="show_reviews">Reviews</string>
+    <string name="reviews_title">Reviews</string>
+    <string name="reviews_body">The loop closes here: the button returns to the list.</string>
+    <string name="to_list">To the list</string>
+</resources>
