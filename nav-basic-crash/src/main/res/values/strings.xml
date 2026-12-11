@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Navigation basic (crash)</string>
+    <string name="wrong_action">Call the list action</string>
+</resources>
