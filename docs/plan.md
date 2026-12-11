@@ -1,5 +1,9 @@
 # Plan: lecture 7 demos (Navigation between fragments)
 
+> This is the branch `compat/agp-8.1.1`: AGP 8.1.1 and Gradle 8.0, the classroom
+> config of the lecture. The tables below describe `master` (AGP 8.3.1, Gradle 8.4).
+> Everything else is the same.
+
 ## Goal
 
 Rebuild the lecture 6 transition "movie list → details → Back" with Navigation Component.
