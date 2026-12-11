@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Navigation basic (first)</string>
+    <string name="details_fixed_title">Movie details</string>
+    <string name="details_fixed_description">The same text for every movie: this stub does not receive the movieId argument yet.</string>
+</resources>

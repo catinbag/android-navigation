@@ -13,6 +13,8 @@
 
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+            <!-- At build time this becomes the intent filter for movies-demo://movie/{movieId}. -->
+            <nav-graph android:value="@navigation/movies_nav" />
         </activity>
     </application>
 

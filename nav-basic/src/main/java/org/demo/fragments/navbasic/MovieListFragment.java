@@ -21,12 +21,15 @@ public class MovieListFragment extends Fragment {
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
         RecyclerView list = view.findViewById(R.id.list);
-        list.setAdapter(new MovieAdapter(Movies.sample(), movie -> openDetails()));
+        list.setAdapter(new MovieAdapter(Movies.sample(),
+                movie -> openDetails(movie.getId())));
     }
 
-    // The controller is taken from the graph host, then the action id declared in the graph.
-    private void openDetails() {
-        NavController navController = NavHostFragment.findNavController(this);
-        navController.navigate(R.id.action_list_to_details);
+    // The controller is taken from the graph host; the movie id travels in the Bundle.
+    private void openDetails(long movieId) {
+        Bundle args = new Bundle();
+        args.putLong("movieId", movieId);
+        NavHostFragment.findNavController(this)
+                .navigate(R.id.action_list_to_details, args);
     }
 }

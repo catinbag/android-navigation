@@ -22,9 +22,12 @@ configuration list without editing source files.
 | gradle.properties | configuration-cache on | removed, parity with lecture 6 |
 | settings.gradle.kts | foojay resolver | removed |
 
-Build check (reported OK): sync passed on JDK 17 with wrapper Gradle 8.0 + AGP 8.1.1;
-Navigation 2.8.9 resolved; `:core:test` passed. Still pending: the first compile/run
-of `nav-basic` (Navigation 2.8.9 AARs against compileSdk 34) and fragment 1.8.5 in the same run.
+Build check (author): sync passed on JDK 17 with wrapper Gradle 8.0 + AGP 8.1.1;
+Navigation 2.8.9 resolved; `:core:test` passed. `assembleDebug` of `nav-basic` and
+`nav-basic-first` passed: Navigation 2.8.9 and fragment 1.8.5 compile on compileSdk 34.
+Verified in the APKs: package names differ (`org.demo.fragments.navbasic`,
+`org.demo.fragments.navbasic.first`); only `nav-basic` carries the VIEW filter with
+scheme `movies-demo`, host `movie`. Still pending: device checks (`docs/checks.md`).
 
 ## Modules
 
@@ -32,8 +35,8 @@ of `nav-basic` (Navigation 2.8.9 AARs against compileSdk 34) and fragment 1.8.5 
 |---|---|---|
 | `app` | starter stub from the wizard | environment check only, no demo |
 | `core` | Java library, copied from `android-fragments` | `Movies.sample()` (20 movies, ids 1..20), `Movies.find(long)`; works offline |
-| `nav-basic` | application | main example; **stage 1 temporarily holds the first transition** |
-| `nav-basic-first` | application, reserve | copy of the first transition, created when the main demo replaces `nav-basic` |
+| `nav-basic` | application | main example: `movieId` argument, deep link (frames 0.4, 4.1–6.4) |
+| `nav-basic-first` | application, reserve | copy of the first transition with the fixed heading (frames 2.2–3.3), created in stage 2 |
 | `nav-basic-safeargs` | application, reserve | Safe Args variant |
 | `nav-basic-cycle` | application, reserve | reviews loop with `popUpTo` (two shows: plain and fixed) |
 | `nav-basic-crash` | application, reserve | wrong action id from details |
@@ -49,7 +52,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | Example | Frames | Module | Run configuration | Files to open |
 |---|---|---|---|---|
 | Manual transition (lecture 6) | 0.2 | `fr-transactions` (other project) | `fr-transactions` | `MainActivity.java`, `showDetails()` |
-| First transition | 2.2–3.3 | `nav-basic` (moves to `nav-basic-first` later) | `nav-basic` | `res/navigation/movies_nav.xml`, `res/layout/activity_main.xml`, `MovieListFragment.java`, `MovieDetailsFragment.java` |
+| First transition | 2.2–3.3 | `nav-basic-first` | `nav-basic-first` | `res/navigation/movies_nav.xml`, `res/layout/activity_main.xml`, `MovieListFragment.java`, `MovieDetailsFragment.java` |
 | Main demo (args + deep link) | 0.4, 4.1–6.4 | `nav-basic` | `nav-basic` | graph, manifest, both fragments |
 | Safe Args | 4.R1.1–4.R1.2 | `nav-basic-safeargs` | `nav-basic-safeargs` | both fragments, generated `Directions`/`Args` |
 | Reviews loop | 5.R1.1–5.R1.3 | `nav-basic-cycle` | `nav-basic-cycle` | graph (action from reviews) |
@@ -62,7 +65,8 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 
 | Stage | Example | Written | Built and run |
 |---|---|---|---|
-| 1 | `nav-basic`: first transition (fixed heading) | yes | sync and `:core:test` OK (author); device checks pending |
+| 1 | `nav-basic-first`: first transition (fixed heading) | yes | sync and `:core:test` OK (author); device checks pending |
+| 2 | `nav-basic`: main demo (args + deep link) | yes | `assembleDebug` OK; device checks pending |
 
 ## Docs
 

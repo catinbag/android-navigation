@@ -12,5 +12,12 @@
     </fragment>
     <fragment
         android:id="@+id/movie_details"
-        android:name="org.demo.fragments.navbasic.MovieDetailsFragment" />
+        android:name="org.demo.fragments.navbasic.MovieDetailsFragment">
+        <!-- Required argument: no defaultValue, navigate() fails without it. -->
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+        <!-- External entry: the template uses the argument name. -->
+        <deepLink app:uri="movies-demo://movie/{movieId}" />
+    </fragment>
 </navigation>

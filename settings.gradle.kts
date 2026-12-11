@@ -23,3 +23,4 @@ rootProject.name = "AndroidNavigation"
 include(":app")
 include(":core")
 include(":nav-basic")
+include(":nav-basic-first")

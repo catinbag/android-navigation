@@ -9,5 +9,12 @@ each reported result.
 |---|---|---|---|---|
 | 1 | 1 | Environment | Android Studio syncs on JDK 17 with wrapper Gradle 8.0 and AGP 8.1.1. Run configuration `app`: installs and shows "Hello World" | OK (reported): sync passed on JDK 17 (Gradle JVM set in Android Studio), Navigation 2.8.9 resolved. App run not reported yet |
 | 2 | 1 | Core tests | `./gradlew :core:test` passes (copied library) | OK (reported) |
-| 3 | 1 | First transition | Run configuration `nav-basic`: the list of 20 movies opens at start; a tap opens details with the fixed heading "Movie details"; "Back" returns to the list in one press | pending |
-| 4 | 1 | Same heading for any movie | Open movie 1, back, open movie 2: the heading does not change (no `movieId` argument yet) | pending |
+| 3 | 1 | First transition | Run configuration `nav-basic-first` (reserve copy from stage 2): the list of 20 movies opens at start; a tap opens details with the fixed heading "Movie details"; "Back" returns to the list in one press | pending |
+| 4 | 1 | Same heading for any movie | In `nav-basic-first` open movie 1, back, open movie 2: the heading does not change (no `movieId` argument) | pending |
+| 5 | 2 | Side-by-side install | Build and install `nav-basic` and `nav-basic-first`: two icons in the launcher, each opens its own variant | pending |
+| 6 | 2 | Title depends on the film (frame 4.4) | `nav-basic`: open film 1, Back, open film 2 — the titles differ and match the list | pending |
+| 7 | 2 | Rotation and Back (frame 5.3) | In details rotate the device — the same film stays; one "Back" press — the list | pending |
+| 8 | 2 | Deep link, id 1 (frame 6.3) | Remove the `nav-basic` task from recents, then the adb command with `movies-demo://movie/1` — details of film 1; "Back" — the start list | pending |
+| 9 | 2 | Deep link, id 999 (frame 6.4) | The same command with `999` — details show «Фильм не найден» | pending |
+| 10 | 2 | Deep link, abc (frame 6.4) | Return to the list first, then the command with `abc` — the details do not open | pending |
+| 11 | 2 | Merged manifest | In Android Studio open `nav-basic/AndroidManifest.xml` → "Merged Manifest" tab: the activity filter has VIEW + DEFAULT + BROWSABLE, scheme `movies-demo`, host `movie` | pending |
