@@ -17,6 +17,7 @@ One topic, shown in several small apps: navigation between fragments with the Na
 | `nav-drawer` | Reserve: `DrawerLayout`, `AppBarConfiguration`, the menu button vs "Up" (frames 7.R2.1–7.R3.1) |
 | `nav-tabs` | Reserve: two pages «Описание» and «Отзывы» inside the details, `ViewPager2` + `TabLayoutMediator` (frame 7.R4.1) |
 | `nav-stack` | Extra: the visible back stack — a panel with the destinations, top first, and `popBackStack()` from code |
+| `nav-deeplink` | Extra: deep links as the whole demo — `movies-app://movies` on the list and `movies-app://movie/{movieId}` on the details, the programmatic entry `navigate(Uri)` from the list (frames 6.1–6.4, extended) |
 | `app` | An empty module made by the IDE project wizard. The demos do not use it |
 
 The reserve modules keep one navigation task per app: the instructor opens a ready variant from the run configuration list without editing source files.
@@ -35,6 +36,7 @@ The reserve modules keep one navigation task per app: the instructor opens a rea
 | `nav-drawer` | `nav-drawer` | 7.R2–7.R3 | `MainActivity`, `activity_main.xml` | none |
 | `nav-tabs` | `nav-tabs` | 7.R4 | `MovieDetailsFragment`, `DetailsPagerAdapter` | none |
 | `nav-stack` | `nav-stack` | extra (1.2, 5.1–5.3) | `MainActivity`, `renderStack()` | `StackDemo` |
+| `nav-deeplink` | `nav-deeplink` | extra (6.1–6.4) | the graph, the manifest, `MovieListFragment` `openByUri()` | none |
 
 Frame numbers refer to `docs/lecture7/level2-slides.md`. The order of the lecture and the minutes: `docs/lecture7/level1-plan.md`.
 
@@ -47,6 +49,15 @@ adb shell am start -a android.intent.action.VIEW -f 0x10000000 -d 'movies-demo:/
 ```
 
 `1` opens the movie, `999` shows «Фильм не найден», `abc` does not open the details. The generated intent filter: VIEW + DEFAULT + BROWSABLE, scheme `movies-demo`, host `movie`.
+
+The extra `nav-deeplink` owns its own scheme `movies-app`, so both apps can be installed together. Remove its task from the recent apps list, then:
+
+```
+adb shell am start -a android.intent.action.VIEW -f 0x10000000 -d 'movies-app://movies'
+adb shell am start -a android.intent.action.VIEW -f 0x10000000 -d 'movies-app://movie/7'
+```
+
+The first command opens the list (a deep link to the start destination): "Back" closes the app. The second opens the details of film 7: Navigation puts the synthesized list below, "Back" returns to it. `999` shows «Фильм не найден», `abc` does not open the details. The buttons at the bottom of the list call `NavController.navigate(Uri)` with URIs from the same templates: the programmatic deep link without adb.
 
 ## Branches
 

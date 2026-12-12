@@ -32,3 +32,4 @@ include(":nav-bottom")
 include(":nav-drawer")
 include(":nav-tabs")
 // nav-stack reads the Navigation 2.8 API (getCurrentBackStack) and is not built on this branch.
+include(":nav-deeplink")
