@@ -23,8 +23,7 @@
     <fragment
         android:id="@+id/reviews"
         android:name="org.demo.fragments.navbasic.ReviewsFragment">
-        <!-- Frame 5.R1.1: the plain action adds a second list to the stack.
-             In class (frame 5.R1.2) add here:
+        <!-- The plain action adds a second list to the stack. The fix: add here
              app:popUpTo="@id/movie_list" and app:popUpToInclusive="true". -->
         <action
             android:id="@+id/action_reviews_to_list"
