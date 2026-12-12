@@ -5,7 +5,7 @@ import android.os.Bundle;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.fragment.app.Fragment;
 
-/** Module 0: the old navigation — the Activity drives FragmentManager transactions. */
+/** The old navigation: the Activity drives FragmentManager transactions. */
 public class MainActivity extends AppCompatActivity implements OnMovieClickListener {
 
     @Override

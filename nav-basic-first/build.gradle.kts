@@ -2,8 +2,8 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve copy of stage 1 (the first transition, fixed heading in details).
-// Same namespace as nav-basic so the package and the class names stay as in the slides;
+// Copy of the first transition (fixed heading in details).
+// Same namespace as nav-basic so the package and the class names match the main demo;
 // only the applicationId differs so both apps install side by side.
 android {
     namespace = "org.demo.fragments.navbasic"

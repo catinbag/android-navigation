@@ -1,12 +1,12 @@
 plugins {
     alias(libs.plugins.androidApplication)
-    // Reserve demo 4.R1.1–4.R1.2: Safe Args generates Java classes from the graph.
+    // Demo: Safe Args generates Java classes from the graph.
     alias(libs.plugins.androidNavigationSafeargs)
 }
 
-// Reserve variant of the main demo: the movieId argument travels through the
+// Variant of the main demo: the movieId argument travels through the
 // generated Directions and Args classes. Same namespace as nav-basic so the
-// package stays as in the slides; only the applicationId differs.
+// package matches the main demo; only the applicationId differs.
 android {
     namespace = "org.demo.fragments.navbasic"
     compileSdk = 34

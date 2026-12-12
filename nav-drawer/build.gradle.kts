@@ -2,8 +2,8 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve demo 7.R2.1–7.R3.1: DrawerLayout with NavigationView.
-// Top-level screens get the menu button, the details screen gets "Up" (frame 7.R3.1).
+// Demo: DrawerLayout with NavigationView.
+// Top-level screens get the menu button, the details screen gets "Up".
 android {
     namespace = "org.demo.fragments.navdrawer"
     compileSdk = 34

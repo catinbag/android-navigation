@@ -27,8 +27,8 @@ public class MovieDetailsFragment extends Fragment {
         Movie movie = Movies.find(movieId);
         ((TextView) view.findViewById(R.id.title)).setText(movie.toString());
         ((TextView) view.findViewById(R.id.description)).setText(movie.getDescription());
-        // Frame 8.2: action_list_to_details belongs to the list, not to this screen.
-        // The educational call fails; the catch keeps the screen on the details.
+        // action_list_to_details belongs to the list, not to this screen.
+        // This wrong call fails; the catch keeps the screen on the details.
         view.findViewById(R.id.button_wrong_action).setOnClickListener(v -> {
             try {
                 NavHostFragment.findNavController(this)

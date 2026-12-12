@@ -2,7 +2,7 @@ package org.demo.fragments.navdrawer;
 
 import androidx.fragment.app.Fragment;
 
-/** Reserve screen of the demo. */
+/** Placeholder screen. */
 public class SettingsFragment extends Fragment {
 
     public SettingsFragment() {

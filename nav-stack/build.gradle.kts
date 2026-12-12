@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Extra demo: the back stack made visible. The panel shows the fragments of the
+// Demo: the back stack made visible. The panel shows the fragments of the
 // host, top first; popBackStack() in the details pops the stack from code.
 android {
     namespace = "org.demo.fragments.navstack"

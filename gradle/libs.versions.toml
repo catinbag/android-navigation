@@ -10,11 +10,11 @@ appcompat = "1.6.1"
 material = "1.10.0"
 constraintlayout = "2.1.4"
 recyclerview = "1.3.1"
-# 1.8.x: minCompileSdk 34. 1.9.x needs AGP 8.1.1 as a minimum: no reserve, not used.
+# 1.8.x: minCompileSdk 34. 1.9.x needs AGP 8.1.1 as a minimum: not used.
 fragment = "1.8.5"
-# First candidate per the code brief. Build check on AGP 8.1.1 + compileSdk 34 is pending.
+# First version candidate. Build check on AGP 8.1.1 + compileSdk 34 is pending.
 navigation = "2.8.9"
-# For the nav-tabs reserve module.
+# For the nav-tabs module.
 viewpager2 = "1.1.0"
 
 [libraries]
@@ -32,5 +32,5 @@ viewpager2 = { group = "androidx.viewpager2", name = "viewpager2", version.ref =
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
-# Applied in the Safe Args reserve module, same version as the libraries.
+# Applied in the Safe Args module, same version as the libraries.
 androidNavigationSafeargs = { id = "androidx.navigation.safeargs", version.ref = "navigation" }
