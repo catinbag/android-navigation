@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Navigation deep links</string>
+    <string name="details_not_found">Фильм не найден</string>
+    <string name="open_movie_one">Open movie 1 by URI</string>
+    <string name="open_movie_unknown">Open movie 999 by URI</string>
+</resources>
