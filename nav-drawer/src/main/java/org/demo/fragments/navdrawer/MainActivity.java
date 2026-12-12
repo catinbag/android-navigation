@@ -24,7 +24,7 @@ public class MainActivity extends AppCompatActivity {
         DrawerLayout drawerLayout = findViewById(R.id.drawer_layout);
         NavigationView navigationView = findViewById(R.id.nav_view);
         Toolbar toolbar = findViewById(R.id.toolbar);
-        // Frame 7.R2.2: the top-level screens show the menu button, the others show "Up".
+        // The top-level screens show the menu button, the others show "Up".
         AppBarConfiguration config = new AppBarConfiguration.Builder(
                 R.id.movie_list, R.id.favorites, R.id.settings)
                 .setOpenableLayout(drawerLayout)

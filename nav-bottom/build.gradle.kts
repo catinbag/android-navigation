@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve demo 7.R1.1–7.R1.2: BottomNavigationView with three sections.
+// Demo: BottomNavigationView with three sections.
 // Menu item ids equal the nested graph ids; NavigationUI keeps a stack per section.
 android {
     namespace = "org.demo.fragments.navbottom"

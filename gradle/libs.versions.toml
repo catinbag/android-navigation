@@ -13,7 +13,7 @@ fragment = "1.6.2"
 # 2.5.3: the last line working with compileSdk 33; 2.7.0+ needs 34.
 # Multi back stacks (nav-bottom) work since 2.4. nav-stack needs the 2.8 API and is excluded on this branch.
 navigation = "2.5.3"
-# For the nav-tabs reserve module. 1.1.0 requires compileSdk 34; 1.0.0 works with 33.
+# For the nav-tabs module. 1.1.0 requires compileSdk 34; 1.0.0 works with 33.
 viewpager2 = "1.0.0"
 
 [libraries]
@@ -31,5 +31,5 @@ viewpager2 = { group = "androidx.viewpager2", name = "viewpager2", version.ref =
 
 [plugins]
 androidApplication = { id = "com.android.application", version.ref = "agp" }
-# Applied in the Safe Args reserve module, same version as the libraries.
+# Applied in the Safe Args module, same version as the libraries.
 androidNavigationSafeargs = { id = "androidx.navigation.safeargs", version.ref = "navigation" }

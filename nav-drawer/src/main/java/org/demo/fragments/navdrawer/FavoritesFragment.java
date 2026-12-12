@@ -2,7 +2,7 @@ package org.demo.fragments.navdrawer;
 
 import androidx.fragment.app.Fragment;
 
-/** Reserve screen of the demo: the favorites section stack is saved while you are away. */
+/** Placeholder screen: the favorites section stack is saved while you are away. */
 public class FavoritesFragment extends Fragment {
 
     public FavoritesFragment() {

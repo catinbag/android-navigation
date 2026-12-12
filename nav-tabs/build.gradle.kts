@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve demo 7.R4.1: two pages inside the details screen.
+// Demo: two pages inside the details screen.
 // ViewPager2 + FragmentStateAdapter, TabLayoutMediator binds the tabs. One destination in the stack.
 android {
     namespace = "org.demo.fragments.navtabs"

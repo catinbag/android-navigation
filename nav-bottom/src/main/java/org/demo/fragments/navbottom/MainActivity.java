@@ -15,7 +15,7 @@ public class MainActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_main);
-        // Frame 7.R1.2: NavigationUI saves and restores the section stacks (Navigation 2.4+).
+        // NavigationUI saves and restores the section stacks (Navigation 2.4+).
         NavController navController =
                 ((NavHostFragment) getSupportFragmentManager().findFragmentById(R.id.nav_host))
                         .getNavController();

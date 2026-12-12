@@ -34,7 +34,7 @@ public class MovieDetailsFragment extends Fragment {
         pager.setAdapter(new DetailsPagerAdapter(this, movieId));
 
         TabLayout tabs = view.findViewById(R.id.tabs);
-        // Frame 7.R4.1: the mediator binds the two pages to the two tabs.
+        // The mediator binds the two pages to the two tabs.
         mediator = new TabLayoutMediator(tabs, pager,
                 (tab, position) -> tab.setText(position == 0
                         ? R.string.tab_description : R.string.tab_reviews));
@@ -44,7 +44,7 @@ public class MovieDetailsFragment extends Fragment {
     @Override
     public void onDestroyView() {
         super.onDestroyView();
-        // Frame 7.R4.1: detach the mediator when the details View is destroyed.
+        // Detach the mediator when the details View is destroyed.
         if (mediator != null) {
             mediator.detach();
             mediator = null;

@@ -2,9 +2,9 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve demo 5.R1.1–5.R1.3: the loop "list → details → reviews → list".
+// Demo: the loop "list → details → reviews → list".
 // Ships with the plain action_reviews_to_list: it adds a second list to the stack.
-// In class the instructor adds app:popUpTo and popUpToInclusive (frame 5.R1.2).
+// The fix: add app:popUpTo and popUpToInclusive to that action.
 android {
     namespace = "org.demo.fragments.navbasic"
     compileSdk = 33

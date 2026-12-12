@@ -16,7 +16,7 @@ public class ReviewsFragment extends Fragment {
 
     @Override
     public void onViewCreated(@NonNull View view, @Nullable Bundle savedInstanceState) {
-        // The loop closes here. Frame 5.R1.2 adds popUpTo to this action in the graph.
+        // The loop closes here. The popUpTo fix on this action in the graph breaks the loop.
         view.findViewById(R.id.button_to_list).setOnClickListener(v ->
                 NavHostFragment.findNavController(this)
                         .navigate(R.id.action_reviews_to_list));

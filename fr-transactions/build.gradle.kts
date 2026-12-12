@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Module 0: the old navigation from lecture 6 — manual FragmentManager transactions.
+// The old navigation: manual FragmentManager transactions.
 // No Navigation dependency here: the comparison with nav-basic is the point of the demo.
 android {
     namespace = "org.demo.fragments.frtransactions"

@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Extra demo: deep links as the whole topic. Two URI templates in one graph,
+// Demo: deep links as the whole topic. Two URI templates in one graph,
 // the programmatic entry navigate(Uri) from the list screen.
 android {
     namespace = "org.demo.fragments.navdeeplink"

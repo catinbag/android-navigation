@@ -3,6 +3,6 @@
     <string name="movies">Фильмы</string>
     <string name="favorites">Избранное</string>
     <string name="genres">Жанры</string>
-    <string name="favorites_body">Reserve screen of the demo. The stack of this section is saved while you are away.</string>
-    <string name="genres_body">Reserve screen of the demo. The stack of this section is saved while you are away.</string>
+    <string name="favorites_body">Placeholder screen of the demo. The stack of this section is saved while you are away.</string>
+    <string name="genres_body">Placeholder screen of the demo. The stack of this section is saved while you are away.</string>
 </resources>

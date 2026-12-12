@@ -6,7 +6,7 @@
     <fragment
         android:id="@+id/movie_list"
         android:name="org.demo.fragments.navbasic.MovieListFragment">
-        <!-- The action lives here, at the list. Frame 8.2 calls it from the details. -->
+        <!-- The action lives here, at the list. The demo calls it from the details. -->
         <action
             android:id="@+id/action_list_to_details"
             app:destination="@id/movie_details" />

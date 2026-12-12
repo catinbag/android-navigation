@@ -3,6 +3,6 @@
     <string name="movies">Фильмы</string>
     <string name="favorites">Избранное</string>
     <string name="settings">Настройки</string>
-    <string name="favorites_body">Reserve screen of the demo.</string>
-    <string name="settings_body">Reserve screen of the demo.</string>
+    <string name="favorites_body">Placeholder screen of the demo.</string>
+    <string name="settings_body">Placeholder screen of the demo.</string>
 </resources>

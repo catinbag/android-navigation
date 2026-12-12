@@ -2,7 +2,7 @@ plugins {
     alias(libs.plugins.androidApplication)
 }
 
-// Reserve demo 8.2: the action belongs to the list. Calling it from the details
+// Demo: the action belongs to the list. Calling it from the details
 // throws IllegalArgumentException; the demo catches it and logs to Logcat.
 android {
     namespace = "org.demo.fragments.navbasic"
