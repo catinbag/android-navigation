@@ -57,10 +57,12 @@ carries the VIEW filter with scheme `movies-demo`, host `movie`. Branch build ch
 | `nav-drawer` | application, reserve | drawer «Фильмы», «Избранное», «Настройки»; `AppBarConfiguration`, menu button vs «Up» (frames 7.R2.1–7.R3.1) |
 | `nav-tabs` | application, reserve | tabs «Описание»/«Отзывы» inside the details; `ViewPager2`, `FragmentStateAdapter`, `TabLayoutMediator.detach()` on view destroy (frame 7.R4.1) |
 | `nav-stack` | application, extra | visible back stack: a panel with the host fragments, top first; `popBackStack()` from code; `addOnDestinationChangedListener` log (serves frames 1.2, 5.1–5.3) |
+| `nav-deeplink` | application, extra | deep links on their own scheme `movies-app`: `movies-app://movies` on the list, `movies-app://movie/{movieId}` on the details; the buttons on the list call `navigate(Uri)` (extends stage 6) |
 
 Switching method: one application module per variant → one run configuration each,
 own `applicationId` (`org.demo.fragments.navbasic.*`). Only the main `nav-basic`
-handles the lecture URI `movies-demo://movie/{movieId}`.
+handles the lecture URI `movies-demo://movie/{movieId}`; the extra `nav-deeplink`
+uses its own scheme `movies-app` with hosts `movies` and `movie`.
 `fr-transactions` runs separately from the lecture 6 project (frame 0.2).
 
 ## Examples
@@ -77,6 +79,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | Drawer, Up vs Back | 7.R2–7.R3 | `nav-drawer` | `nav-drawer` | `MainActivity.java`, `activity_main.xml`, `drawer_nav.xml` |
 | Tabs in details | 7.R4 | `nav-tabs` | `nav-tabs` | `MovieDetailsFragment.java`, `DetailsPagerAdapter.java`, `TabLayoutMediator` |
 | Visible stack | extra (1.2, 5.1–5.3) | `nav-stack` | `nav-stack` | `MainActivity.java` `renderStack()`, `MovieDetailsFragment.java` `popBackStack()` |
+| Deep link variants | extra (6.1–6.4) | `nav-deeplink` | `nav-deeplink` | the graph, the manifest, `MovieListFragment.java` `openByUri()` |
 
 ## Status
 
@@ -92,6 +95,7 @@ handles the lecture URI `movies-demo://movie/{movieId}`.
 | 7R2 | `nav-drawer`: drawer, Up vs Back | yes | `assembleDebug` OK; device checks pending |
 | 7R4 | `nav-tabs`: tabs in details | yes | `assembleDebug` OK; device checks pending |
 | extra | `nav-stack`: visible stack | yes | `assembleDebug` OK; device checks pending |
+| extra | `nav-deeplink`: deep link variants | yes | `assembleDebug` OK; merged manifest checked (two VIEW+DEFAULT+BROWSABLE filters, scheme `movies-app`, hosts `movies` and `movie`); device checks pending |
 
 ## Docs
 

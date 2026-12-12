@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/movies_nav"
+    app:startDestination="@id/movie_list">
+    <fragment
+        android:id="@+id/movie_list"
+        android:name="org.demo.fragments.navdeeplink.MovieListFragment">
+        <action
+            android:id="@+id/action_list_to_details"
+            app:destination="@id/movie_details" />
+        <!-- Deep link to the start destination: no parents to synthesize, "Back" closes the app. -->
+        <deepLink app:uri="movies-app://movies" />
+    </fragment>
+    <fragment
+        android:id="@+id/movie_details"
+        android:name="org.demo.fragments.navdeeplink.MovieDetailsFragment">
+        <!-- Required argument: the {movieId} placeholder of the deep link fills it. -->
+        <argument
+            android:name="movieId"
+            app:argType="long" />
+        <!-- External entry: Navigation converts {movieId} to long and puts the start list below. -->
+        <deepLink app:uri="movies-app://movie/{movieId}" />
+    </fragment>
+</navigation>
